@@ -19,9 +19,18 @@
   * RQ?
 
 # Create Report
+* create report from object
+* Object structure:
+  * type --> [chart, vo2max_summary, training_zones.....]
+  * y1 --> {value: "something", colour: "f0000", show_scale: true}
+  * y2 --> {value: "something", colour: "f0000", show_scale: false}
+  * y3 --> {value: "something", colour: "f0000", show_scale: true}
+  * x --> {value: "something", time: true}
+  * index --> int
 * dynamic charts (up to 3 params on Y)
 * dynamic tables?
-* saving template (the structure of the report needs to be sort of an array of element so they could be shuffled easier)
+* saving template
+
 
 # Generate PDF
 * header + logo
