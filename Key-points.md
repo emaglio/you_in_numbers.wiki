@@ -22,10 +22,10 @@
 * create report from object
 * Object structure:
   * type --> [chart, vo2max_summary, training_zones.....]
-  * y1 --> {value: "something", colour: "f0000", show_scale: bool}
-  * y2 --> {value: "something", colour: "f0000", show_scale: bool}
-  * y3 --> {value: "something", colour: "f0000", show_scale: bool}
-  * x --> {value: "something", time: true}
+  * y1 --> {name: "something", colour: "f0000", show_scale: bool}
+  * y2 --> {name: "something", colour: "f0000", show_scale: bool}
+  * y3 --> {name: "something", colour: "f0000", show_scale: bool}
+  * x --> {name: "something", time: true}
   * index --> int
   * show_vo2max --> bool
   * show_AT --> bool
